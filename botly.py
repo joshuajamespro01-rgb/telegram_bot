@@ -302,9 +302,9 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
         text = (
             "🏦 *Pay with Bank Transfer*\n\n"
             "Transfer *#46,000* to:\n\n"
-            "Account: `8084916484`\n"
-            "Bank: Opay\n"
-            "Name: Honour Joshua\n\n"
+            "Account: `0928356346`\n"
+            "Bank: PAGA\n"
+            "Name: Honour Afangideh\n\n"
             "After payment, send screenshot to admin 👇"
         )
         keyboard = [
@@ -348,9 +348,9 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
         text = (
             "🏦 *Pay with Bank Transfer*\n\n"
             "Transfer *#460,000* to:\n\n"
-            "Account: `8084916484`\n"
-            "Bank: Opay\n"
-            "Name: Honour Joshua\n\n"
+            "Account: `0928356346`\n"
+            "Bank: PAGA\n"
+            "Name: Honour Afangideh\n\n"
             "After payment, send screenshot to admin 👇"
         )
         keyboard = [
@@ -375,3 +375,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
